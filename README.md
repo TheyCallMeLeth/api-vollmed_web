@@ -89,7 +89,7 @@ Para que o envio de e-mails funcione corretamente, é necessário utilizar um **
 - Caso utilize um e-mail inválido ou fictício, o envio falhará e poderá gerar erros na aplicação.
 
 ## 👤 Autor
-Desenvolvido por Raul Alves (Letch)
+Desenvolvido por Raul Alves (Leth)
 Projeto de estudo e portfólio.
   
 
